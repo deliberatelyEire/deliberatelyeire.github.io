@@ -11,7 +11,7 @@ readTime: "9 min read"
 cover: "cover.png"
 sources: "General Scheme of the Irish Nationality and Citizenship (Amendment) Bill 2026, Department of Justice, Home Affairs and Migration (gov.ie), September 2026"
 featured: false
-order: 2
+order: 3
 ---
 
 A plain-language guide to the General Scheme published by the Department of Justice, Home Affairs and Migration

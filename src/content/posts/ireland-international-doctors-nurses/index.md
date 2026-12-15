@@ -12,8 +12,8 @@ readTime: "8 min read"
 cover: "cover.png"
 coverAlt: "Bar chart: 52% of Ireland's practising nurses and midwives and 43% of its clinically active doctors trained abroad, 2025"
 sources: "NMBI State of the Register 2024 and 2025; Medical Council Medical Workforce Intelligence Report 2025; CSO Population and Migration Estimates, April 2025; NTPF waiting list open data, September 2026; Department of Health; DETE Employment Permit Statistics 2021 to 2025; Immigration Service Delivery; General Scheme of the Citizenship (Amendment) Bill 2026"
-featured: true
-order: 1
+featured: false
+order: 2
 ---
 
 

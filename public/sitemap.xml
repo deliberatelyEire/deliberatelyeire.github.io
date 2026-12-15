@@ -39,4 +39,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- UCD Working Paper on the Citizenship Bill -->
+  <url>
+    <loc>https://deliberatelyeire.github.io/article/citizenship-bill-critical-skills</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
