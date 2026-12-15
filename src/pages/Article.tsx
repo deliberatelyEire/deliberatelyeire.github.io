@@ -238,13 +238,28 @@ const Article = () => {
                     // image never loads at all. Every figure in every article was silently
                     // blank. The card images elsewhere lazy-load fine because they sit in
                     // an aspect-ratio container and have a real box to observe.
+                    //
+                    // Figures are 1600px wide with 20px labels, so on a phone the text
+                    // shrinks to a few pixels. Each one links to the full-size file, and
+                    // small screens get a hint to tap it.
                     return (
-                      <img
-                        src={src || ""}
-                        alt={alt || ""}
-                        className="w-full rounded-lg my-6 border border-border"
-                        decoding="async"
-                      />
+                      <a
+                        href={src || ""}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="block my-6 no-underline"
+                        aria-label={alt ? `Open full-size figure: ${alt}` : "Open full-size figure"}
+                      >
+                        <img
+                          src={src || ""}
+                          alt={alt || ""}
+                          className="w-full rounded-lg border border-border"
+                          decoding="async"
+                        />
+                        <span className="block sm:hidden mt-1 type-meta text-muted-foreground text-center">
+                          Tap the figure to open it full size
+                        </span>
+                      </a>
                     );
                   },
                   h1: ({ children }) => (
